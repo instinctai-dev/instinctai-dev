@@ -1,38 +1,61 @@
 <div align="center">
-  <img src="./hero.svg" width="100%" alt="instinctai-dev, the build account of Mohamed Ghanem">
+
+<img src="./hero.svg" alt="instinctai-dev, the build account of Mohamed Ghanem" width="100%"/>
+
 </div>
 
-This account belongs to **Mohamed Ghanem** ([@mohamedghanem-dev](https://github.com/mohamedghanem-dev)). It is where his software is kept.
+<br/>
 
-It is the shelf for what he ships: SaaS tools, offline desktop systems for Windows, Android apps, and the automation in between.
+<p align="center">
+This is <b>Mohamed Ghanem</b>'s build account: <b>SaaS products, offline Windows systems, Android apps, bots and automation</b>.<br/>
+Everything public here is finished enough to open and judge. Work in progress stays private until it works.
+</p>
 
-What is public here is finished enough to open and judge. Work in progress stays private until it works.
+<details>
+<summary><b>🇪🇬 نبذة بالعربي</b></summary>
+<div dir="rtl">
+
+ده حساب البناء الخاص بـ **محمد غانم** ([@mohamedghanem-dev](https://github.com/mohamedghanem-dev)). كل مشروع هنا جاهز إنك تفتحه وتجربه: منصات SaaS وسيستمات ويندوز شغالة أوفلاين وتطبيقات أندرويد وبوتات وأتمتة. اللي لسه شغال عليه بيفضل خاص لحد ما يخلص.
+
+</div>
+</details>
+
+<br/>
 
 <img src="./rule.svg" width="100%" alt="">
 
-## Selected work
+## 01 · Building with AI
 
-### [Nitro Code](https://github.com/instinctai-dev/nitrocode-desktop)
+The products here are built with coding agents, and the decisions stay human: what ships, what it costs to run, what is secure enough to release. The stack is deliberately narrow, so a new project starts from a working base instead of a blank page.
+
+`Instinct` · `opencode` · `Supabase` · `Cloudflare` · `n8n` · `GitHub Actions`
+
+<img src="./rule.svg" width="100%" alt="">
+
+## 02 · Nitro Code
+
+### <img src="./nitro-code-mark.svg" width="24" alt="Nitro Code icon"> [Nitro Code](https://github.com/instinctai-dev/nitrocode-desktop)
 
 A desktop AI coding agent, rebuilt on opencode and made for Arabic and English users. It turns a written spec into working files, shows the session as it runs, and ships as a Windows build from GitHub Actions. Bring your own model keys.
 
 `TypeScript` · `Electron` · [nitro-code.web.app](https://nitro-code.web.app)
 
-### [Kalima Studio](https://github.com/instinctai-dev/kalima-studio)
-
-Subtitles and reels for Arabic video, running entirely in the browser. Upload a clip, transcribe the speech with Whisper on the device, fix the timing, pick a style, and export the video with the subtitles burned in. No upload to a server, no account.
-
-`JavaScript` · `WebGPU` · [Live](https://instinctai-dev.github.io/kalima-studio/)
-
-### [BotForge](https://github.com/instinctai-dev/botforge)
-
-A no-code Telegram bot builder. Draw the conversation as a flow, test it in a browser simulator, then deploy it to free Cloudflare Workers. Broadcasts, tags and analytics included, in Arabic and English.
-
-`JavaScript` · `Cloudflare Workers` · [Live](https://instinctai-dev.github.io/botforge/)
+| Repo | What it is | Stack |
+|---|---|---|
+| [**nitrocode-desktop**](https://github.com/instinctai-dev/nitrocode-desktop) | The desktop app: sessions, spec-to-files, Windows build | Electron · TypeScript |
+| [**kalima-studio**](https://github.com/instinctai-dev/kalima-studio) | Arabic subtitles and reels, entirely in the browser | WebGPU · Whisper |
+| [**botforge**](https://github.com/instinctai-dev/botforge) | No-code Telegram bot builder, deploys to Workers | Cloudflare Workers |
+| [**openchamber**](https://github.com/instinctai-dev/openchamber) | The upstream agentic environment, kept for the Nitro Chamber builds | TypeScript |
 
 <img src="./rule.svg" width="100%" alt="">
 
-## Everything else
+## 03 · Stack
+
+`TypeScript` · `React` · `Next.js` · `Node.js` · `Python` · `Electron` · `Flutter` · `SQLite` · `Postgres` · `Supabase` · `Cloudflare Workers` · `GitHub Actions` · `Whisper` · `WebGPU`
+
+<img src="./rule.svg" width="100%" alt="">
+
+## 04 · Selected work
 
 **Web products**
 
@@ -69,41 +92,21 @@ A no-code Telegram bot builder. Draw the conversation as a flow, test it in a br
 | [Screen Recorder](https://github.com/instinctai-dev/screen-recorder) | Recording up to 1440p60, no watermark, built-in trimmer |
 | [CinePlus](https://github.com/instinctai-dev/cineplus) | Movies and series discovery on TMDB data, trailers only |
 | [Bite](https://github.com/instinctai-dev/bite-app) | Food delivery app, onboarding to live tracking |
-| [Employee Management](https://github.com/instinctai-dev/employee-management-app) | Staff records, offline, Arabic right to left |
-| [NitroCode AI](https://github.com/instinctai-dev/nitrocode-ai) | Arabic AI chat for programmers, model keys kept in a Worker |
-
-**Bots and tooling**
-
-| Project | What it does | Stack |
-|---|---|---|
-| [Podcast video bot](https://github.com/instinctai-dev/podcast-video-bot) | Serves your own video episodes from a private Telegram group | Cloudflare Workers |
-| [arabic-toons-bot](https://github.com/instinctai-dev/arabic-toons-bot) | Library browser with inline buttons, playback on the site | Cloudflare Workers |
-| [opencode-pro-skills](https://github.com/instinctai-dev/opencode-pro-skills) | 12 skills and a working method for opencode: Flutter, Workers, Supabase, Arabic RTL | Shell |
-| [API keys dashboard](https://github.com/instinctai-dev/api-keys-dashboard) | OpenRouter and Groq usage, keys never leave the browser | HTML |
-
-**Starters the rest are built on**
-
-| Project | What it does |
-|---|---|
-| [desktop-app-template](https://github.com/instinctai-dev/desktop-app-template) | Electron base: secure IPC, migrations, roles, backup, installer CI |
-| [desktop-template-flutter](https://github.com/instinctai-dev/desktop-template-flutter) | Flutter Windows starter: SQLite CRUD, RTL, backup, exports |
-
-[openchamber](https://github.com/instinctai-dev/openchamber) is a fork of the upstream agentic environment, kept for the Nitro Chamber builds.
 
 <img src="./rule.svg" width="100%" alt="">
 
-## How this account works
+## 05 · How this account works
 
 <p><img src="./instinct-mark.png" width="30" alt="Instinct"> &nbsp;<b>Instinct</b> is the assistant this account is named after.</p>
 
 <p><b>Nitro Code</b> is the flagship: the desktop agent the rest of this work is built with, and the product most of the hours go into.</p>
 
-The stack across the account is narrow on purpose: TypeScript, React and Next.js on the web, Electron for Windows desktop, Flutter for Android, Supabase and Cloudflare Workers for anything that needs a backend, SQLite for anything that does not, and GitHub Actions for every build.
-
-A dozen projects are private while they are unfinished.
+A dozen projects are private while they are unfinished. The public ones each have a live link or a demo, and a README that says what they do.
 
 <img src="./rule.svg" width="100%" alt="">
 
-## Elsewhere
+## 06 · Elsewhere
 
-His own account is [@mohamedghanem-dev](https://github.com/mohamedghanem-dev): the profile, the badges, and the work from before this account existed. Same person, two shelves.
+His own account is [@mohamedghanem-dev](https://github.com/mohamedghanem-dev): the profile, the badges, and the work from before this account existed.
+
+The two accounts are one person's work: this one holds the products, that one holds the profile.

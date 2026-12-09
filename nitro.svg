@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="270" viewBox="0 0 1100 270" role="img" aria-label="Nitro Code: a desktop AI coding agent, flagship of this account">
+<rect x="1" y="1" width="1098" height="268" rx="16" fill="#0d0e12" stroke="#262830" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" letter-spacing="3" fill="#ff3344">FLAGSHIP · OPEN SOURCE</text>
+<text x="40" y="96" font-family="Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="700" fill="#f4f2f3">Nitro Code</text>
+<text x="40" y="126" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#9a9499">A desktop AI coding agent, rebuilt on opencode, Arabic and English.</text>
+<circle cx="46" cy="156" r="3" fill="#ff3344"/>
+<text x="60" y="160" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Spec to working files in one session</text>
+<circle cx="46" cy="180" r="3" fill="#ff3344"/>
+<text x="60" y="184" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Shows every step as the agent runs</text>
+<circle cx="46" cy="204" r="3" fill="#ff3344"/>
+<text x="60" y="208" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Windows build from GitHub Actions</text>
+<circle cx="46" cy="228" r="3" fill="#ff3344"/>
+<text x="60" y="232" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Bring your own model keys</text>
+<rect x="560" y="46" width="500" height="178" rx="12" fill="#070809" stroke="#262830" stroke-width="1.5"/>
+<circle cx="582" cy="68" r="4.5" fill="#ff5f57"/><circle cx="600" cy="68" r="4.5" fill="#febc2e"/><circle cx="618" cy="68" r="4.5" fill="#28c840"/>
+<text x="810.0" y="72" text-anchor="middle" font-family="Menlo, monospace" font-size="11" fill="#6b6670">nitro-code — session</text>
+<text x="582" y="104" font-family="Menlo, monospace" font-size="12.5" fill="#ff3344">$</text>
+<text x="604" y="104" font-family="Menlo, monospace" font-size="12.5" fill="#e8e4e6">nitrocode run "add login page"</text>
+<text x="582" y="128" font-family="Menlo, monospace" font-size="12.5" fill="#ff3344">›</text>
+<text x="604" y="128" font-family="Menlo, monospace" font-size="12.5" fill="#9a9499">spec: 3 pages, 1 table, 2 edge cases</text>
+<text x="582" y="152" font-family="Menlo, monospace" font-size="12.5" fill="#ff3344">✓</text>
+<text x="604" y="152" font-family="Menlo, monospace" font-size="12.5" fill="#4ade80">wrote 6 files</text>
+<text x="582" y="176" font-family="Menlo, monospace" font-size="12.5" fill="#ff3344">✓</text>
+<text x="604" y="176" font-family="Menlo, monospace" font-size="12.5" fill="#4ade80">tests passing</text>
+<text x="582" y="200" font-family="Menlo, monospace" font-size="12.5" fill="#ff3344">▸</text>
+<text x="604" y="200" font-family="Menlo, monospace" font-size="12.5" fill="#ff6b78">building windows release…</text>
+</svg>

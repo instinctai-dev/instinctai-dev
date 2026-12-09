@@ -12,9 +12,7 @@ What is public here is finished enough to open and judge. Work in progress stays
 
 ## Selected work
 
-### <img src="./nitro-code-mark.png" width="24" alt="Nitro Code icon"> [Nitro Code](https://github.com/instinctai-dev/nitrocode-desktop)
-
-<img src="./nitro-code.png" width="100%" alt="Nitro Code website: a black and red hero over a live coding-agent session">
+### [Nitro Code](https://github.com/instinctai-dev/nitrocode-desktop)
 
 A desktop AI coding agent, rebuilt on opencode and made for Arabic and English users. It turns a written spec into working files, shows the session as it runs, and ships as a Windows build from GitHub Actions. Bring your own model keys.
 
@@ -22,15 +20,11 @@ A desktop AI coding agent, rebuilt on opencode and made for Arabic and English u
 
 ### [Kalima Studio](https://github.com/instinctai-dev/kalima-studio)
 
-<img src="./kalima-studio.png" width="100%" alt="Kalima Studio landing page in Arabic, with a phone mock-up of burned-in subtitles">
-
 Subtitles and reels for Arabic video, running entirely in the browser. Upload a clip, transcribe the speech with Whisper on the device, fix the timing, pick a style, and export the video with the subtitles burned in. No upload to a server, no account.
 
 `JavaScript` · `WebGPU` · [Live](https://instinctai-dev.github.io/kalima-studio/)
 
 ### [BotForge](https://github.com/instinctai-dev/botforge)
-
-<img src="./botforge.png" width="100%" alt="BotForge landing page with a visual flow of bot nodes">
 
 A no-code Telegram bot builder. Draw the conversation as a flow, test it in a browser simulator, then deploy it to free Cloudflare Workers. Broadcasts, tags and analytics included, in Arabic and English.
 
@@ -102,7 +96,7 @@ A no-code Telegram bot builder. Draw the conversation as a flow, test it in a br
 
 <p><img src="./instinct-mark.png" width="30" alt="Instinct"> &nbsp;<b>Instinct</b> is the assistant this account is named after.</p>
 
-<p><img src="./nitro-code-mark.png" width="30" alt="Nitro Code"> &nbsp;<b>Nitro Code</b> is the flagship: the desktop agent the rest of this work is built with, and the product most of the hours go into.</p>
+<p><b>Nitro Code</b> is the flagship: the desktop agent the rest of this work is built with, and the product most of the hours go into.</p>
 
 The stack across the account is narrow on purpose: TypeScript, React and Next.js on the web, Electron for Windows desktop, Flutter for Android, Supabase and Cloudflare Workers for anything that needs a backend, SQLite for anything that does not, and GitHub Actions for every build.
 

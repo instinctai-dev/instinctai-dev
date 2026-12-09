@@ -147,3 +147,15 @@ A dozen projects are private while they are unfinished. The public ones each hav
 His own account is [@mohamedghanem-dev](https://github.com/mohamedghanem-dev): the profile, the badges, and the work from before this account existed.
 
 The two accounts are one person's work: this one holds the products, that one holds the profile.
+
+<br/>
+
+<p><sub><b>07 / STATUS</b></sub></p>
+
+## Status
+
+<p align="center"><img src="./accent.svg" alt="" width="150"/></p>
+
+Open for work. New builds land here first, and they stay private until they work. The footer below runs the loop every product here goes through, from spec to ship.
+
+<p align="center"><img src="./footer.svg" width="100%" alt="Live status: a rotating red radar sweep, a wireframe globe built from code characters, and a scrolling build ticker"/></p>

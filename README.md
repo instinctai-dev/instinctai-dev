@@ -8,7 +8,7 @@
 
 <p align="center">
 This is <b>Mohamed Ghanem</b>'s build account: <b>SaaS products, offline Windows systems, Android apps, bots and automation</b>.<br/>
-Everything public here is finished enough to open and judge. Work in progress stays private until it works.
+AI writes a large part of the code. He keeps the decisions: what ships, what it costs to run, what is secure enough to release.
 </p>
 
 <details>
@@ -22,40 +22,70 @@ Everything public here is finished enough to open and judge. Work in progress st
 
 <br/>
 
-<img src="./rule.svg" width="100%" alt="">
+<p><sub><b>01 / HOW THIS ACCOUNT WORKS: WITH AI</b></sub></p>
 
-## 01 · Building with AI
+## Building with AI
 
-The products here are built with coding agents, and the decisions stay human: what ships, what it costs to run, what is secure enough to release. The stack is deliberately narrow, so a new project starts from a working base instead of a blank page.
+<p align="center"><img src="./accent.svg" alt="" width="150"/></p>
 
-`Instinct` · `opencode` · `Supabase` · `Cloudflare` · `n8n` · `GitHub Actions`
+Not a tool list. This is what was actually shipped with each one.
 
-<img src="./rule.svg" width="100%" alt="">
+<img src="./tools.svg" alt="The tools this account is built with: Instinct, opencode, Supabase, Cloudflare, n8n and GitHub Actions, each with what it is used for" width="100%"/>
 
-## 02 · Nitro Code
+<img src="./steps.svg" alt="Workflow: 01 Define, 02 Spec, 03 Generate, 04 Audit, 05 Polish, 06 Deploy, 07 Document" width="100%"/>
 
-### <img src="./nitro-code-mark.svg" width="24" alt="Nitro Code icon"> [Nitro Code](https://github.com/instinctai-dev/nitrocode-desktop)
+<details>
+<summary><b>How each step works</b></summary>
 
-A desktop AI coding agent, rebuilt on opencode and made for Arabic and English users. It turns a written spec into working files, shows the session as it runs, and ships as a Windows build from GitHub Actions. Bring your own model keys.
+| Step | What happens |
+|---|---|
+| **Define** | One sentence: who it is for and the one problem it solves |
+| **Spec** | The agent writes a short spec: pages, data model, edge cases |
+| **Generate** | It scaffolds the base code from that spec |
+| **Audit** | A second pass reviews security, bugs and missing states |
+| **Polish** | Design, motion, mobile, empty states |
+| **Deploy** | Free hosting, secrets in env vars, custom domain |
+| **Document** | README, screenshots, live link, then repeat |
 
-`TypeScript` · `Electron` · [nitro-code.web.app](https://nitro-code.web.app)
+</details>
 
-| Repo | What it is | Stack |
-|---|---|---|
-| [**nitrocode-desktop**](https://github.com/instinctai-dev/nitrocode-desktop) | The desktop app: sessions, spec-to-files, Windows build | Electron · TypeScript |
-| [**kalima-studio**](https://github.com/instinctai-dev/kalima-studio) | Arabic subtitles and reels, entirely in the browser | WebGPU · Whisper |
-| [**botforge**](https://github.com/instinctai-dev/botforge) | No-code Telegram bot builder, deploys to Workers | Cloudflare Workers |
-| [**openchamber**](https://github.com/instinctai-dev/openchamber) | The upstream agentic environment, kept for the Nitro Chamber builds | TypeScript |
+<br/>
 
-<img src="./rule.svg" width="100%" alt="">
+<p><sub><b>02 / PROOF OF WORK: THE FLAGSHIP</b></sub></p>
 
-## 03 · Stack
+## Nitro Code
+
+<p align="center"><img src="./accent.svg" alt="" width="150"/></p>
+
+<img src="./nitro.svg" alt="Nitro Code: a desktop AI coding agent, rebuilt on opencode, with a terminal mock showing a spec becoming files and a passing build" width="100%"/>
+
+A desktop AI coding agent, rebuilt on opencode and made for Arabic and English users. It turns a written spec into working files, shows the session as it runs, and ships as a Windows build from GitHub Actions. Bring your own model keys. [Open the site](https://nitro-code.web.app) or [read the repo](https://github.com/instinctai-dev/nitrocode-desktop).
+
+| Repo | What it is | Language | Last push |
+|---|---|---|---|
+| [**nitrocode-desktop**](https://github.com/instinctai-dev/nitrocode-desktop) | The desktop app: sessions, spec to files, Windows build | TypeScript | Dec 2026 |
+| [**openchamber**](https://github.com/instinctai-dev/openchamber) | The agentic environment it is built on, kept for Nitro Chamber | TypeScript | Nov 2026 |
+| [**lecture-ai-opencode**](https://github.com/instinctai-dev/lecture-ai-opencode) | The same app built from an opencode spec, APK from CI | Dart | Dec 2026 |
+| [**kalima-studio**](https://github.com/instinctai-dev/kalima-studio) | Arabic subtitles and reels, entirely in the browser | JavaScript | Nov 2026 |
+| [**botforge**](https://github.com/instinctai-dev/botforge) | No-code Telegram bot builder, deploys to Workers | JavaScript | Nov 2026 |
+
+<br/>
+
+<p><sub><b>03 / WHAT HE BUILDS WITH</b></sub></p>
+
+## Stack
+
+<p align="center"><img src="./accent.svg" alt="" width="150"/></p>
 
 `TypeScript` · `React` · `Next.js` · `Node.js` · `Python` · `Electron` · `Flutter` · `SQLite` · `Postgres` · `Supabase` · `Cloudflare Workers` · `GitHub Actions` · `Whisper` · `WebGPU`
 
-<img src="./rule.svg" width="100%" alt="">
+<br/>
 
-## 04 · Selected work
+<p><sub><b>04 / FEATURED WORK</b></sub></p>
+
+## Selected work
+
+<p align="center"><img src="./accent.svg" alt="" width="150"/></p>
 
 **Web products**
 
@@ -88,24 +118,31 @@ A desktop AI coding agent, rebuilt on opencode and made for Arabic and English u
 | [Mudhakir](https://github.com/instinctai-dev/mudhakir) | Study planner: weekly timetable, daily tasks, 7-day plan |
 | [Quran](https://github.com/instinctai-dev/quran-app) | Full mushaf, verse search, recitations, adhkar, offline |
 | [Lecture AI](https://github.com/instinctai-dev/lecture-ai-app) | Record lectures, bookmark moments, transcribe, export |
-| [Lecture AI, opencode build](https://github.com/instinctai-dev/lecture-ai-opencode) | The same app built from an opencode spec, APK from CI |
 | [Screen Recorder](https://github.com/instinctai-dev/screen-recorder) | Recording up to 1440p60, no watermark, built-in trimmer |
 | [CinePlus](https://github.com/instinctai-dev/cineplus) | Movies and series discovery on TMDB data, trailers only |
 | [Bite](https://github.com/instinctai-dev/bite-app) | Food delivery app, onboarding to live tracking |
 
-<img src="./rule.svg" width="100%" alt="">
+<br/>
 
-## 05 · How this account works
+<p><sub><b>05 / WHO IS BEHIND IT</b></sub></p>
+
+## How this account works
+
+<p align="center"><img src="./accent.svg" alt="" width="150"/></p>
 
 <p><img src="./instinct-mark.png" width="30" alt="Instinct"> &nbsp;<b>Instinct</b> is the assistant this account is named after.</p>
 
-<p><b>Nitro Code</b> is the flagship: the desktop agent the rest of this work is built with, and the product most of the hours go into.</p>
+<p><img src="./nitro-code-mark.svg" width="30" alt="Nitro Code"> &nbsp;<b>Nitro Code</b> is the flagship: the desktop agent the rest of this work is built with, and the product most of the hours go into.</p>
 
 A dozen projects are private while they are unfinished. The public ones each have a live link or a demo, and a README that says what they do.
 
-<img src="./rule.svg" width="100%" alt="">
+<br/>
 
-## 06 · Elsewhere
+<p><sub><b>06 / ELSEWHERE</b></sub></p>
+
+## Elsewhere
+
+<p align="center"><img src="./accent.svg" alt="" width="150"/></p>
 
 His own account is [@mohamedghanem-dev](https://github.com/mohamedghanem-dev): the profile, the badges, and the work from before this account existed.
 

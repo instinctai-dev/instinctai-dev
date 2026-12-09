@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="130" viewBox="0 0 1100 130" role="img" aria-label="Workflow: 01 Define, 02 Spec, 03 Generate, 04 Audit, 05 Polish, 06 Deploy, 07 Document">
+<rect x="30" y="40" width="1040" height="1.6" fill="#262830"/>
+<circle cx="60.0" cy="41" r="21" fill="#0d0e12" stroke="#ff3344" stroke-width="1.6"/>
+<text x="60.0" y="46" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ff3344">01</text>
+<text x="60.0" y="88" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Define</text>
+<circle cx="223.33333333333334" cy="41" r="21" fill="#0d0e12" stroke="#ff3344" stroke-width="1.6"/>
+<text x="223.33333333333334" y="46" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ff3344">02</text>
+<text x="223.33333333333334" y="88" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Spec</text>
+<circle cx="386.6666666666667" cy="41" r="21" fill="#0d0e12" stroke="#ff3344" stroke-width="1.6"/>
+<text x="386.6666666666667" y="46" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ff3344">03</text>
+<text x="386.6666666666667" y="88" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Generate</text>
+<circle cx="550.0" cy="41" r="21" fill="#0d0e12" stroke="#ff3344" stroke-width="1.6"/>
+<text x="550.0" y="46" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ff3344">04</text>
+<text x="550.0" y="88" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Audit</text>
+<circle cx="713.3333333333334" cy="41" r="21" fill="#0d0e12" stroke="#ff3344" stroke-width="1.6"/>
+<text x="713.3333333333334" y="46" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ff3344">05</text>
+<text x="713.3333333333334" y="88" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Polish</text>
+<circle cx="876.6666666666667" cy="41" r="21" fill="#0d0e12" stroke="#ff3344" stroke-width="1.6"/>
+<text x="876.6666666666667" y="46" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ff3344">06</text>
+<text x="876.6666666666667" y="88" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Deploy</text>
+<circle cx="1040.0" cy="41" r="21" fill="#0d0e12" stroke="#ff3344" stroke-width="1.6"/>
+<text x="1040.0" y="46" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ff3344">07</text>
+<text x="1040.0" y="88" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#f4f2f3">Document</text>
+</svg>
